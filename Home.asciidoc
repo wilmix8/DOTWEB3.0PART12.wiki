@@ -1,4 +1,4 @@
-JAVA2.0 (WEB-JAVA) is invented by wilmix jemin j in JWEB at year 2016 and it consists of 25 modules simillar to Remotewebapplication SKY P.L JWEB.
+JAVA2.0 (JWEB-JAVA) is invented by wilmix jemin j in JWEB at year 2016 and it consists of 25 modules simillar to Remotewebapplication SKY P.L JWEB.
 
 JAVA2.0   is  part  of  JDollar(JWEB)  and  it  is  otherwise  known   as   Jdollarpart12(JWEB12).
 
